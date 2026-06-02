@@ -1,0 +1,7 @@
+interface:
+  display_name: "Lucide Repo"
+  short_description: "Work safely in lucide-icons/lucide"
+  default_prompt: "Use $lucide-repo to make a safe, targeted change in lucide-icons/lucide."
+
+policy:
+  allow_implicit_invocation: true
